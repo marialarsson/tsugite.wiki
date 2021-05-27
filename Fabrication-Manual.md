@@ -8,7 +8,7 @@ CNC milling machine with 3-axis of motion.
 
 ...
 
-The researchable area should be suitable for the joint size that you want to fabricate.
+The reachable area should be suitable for the joint size that you want to fabricate.
 
 ...
 
