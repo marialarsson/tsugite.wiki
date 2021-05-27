@@ -2,7 +2,7 @@ Description of how to fabricate a joint with your CNC machine.
 
 **Under development...**
 
-# Machine requirements
+## Machine requirements
 
 CNC milling machine with 3-axis of freedom.
 
@@ -56,13 +56,15 @@ Some examples are given below.
 
 ...
 
-# How to mark the origin
+##Origin
+
+### How to mark the origin on the wood
 ...
 
-# How to set the machine origin
+### Where to set the machine origin
 ...
 
-# How to place the wood material in the machine
+## How to place the wood material in the machine
 ...
 
 
