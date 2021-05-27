@@ -4,7 +4,7 @@ Description of how to fabricate a joint with your CNC machine.
 
 ## Machine requirements
 
-CNC milling machine with 3-axis of freedom.
+CNC milling machine with 3-axis of motion.
 
 ...
 
