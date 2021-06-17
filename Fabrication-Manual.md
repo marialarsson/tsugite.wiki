@@ -17,9 +17,6 @@ CNC-machine brands and models from which somebody has successfully fabricated jo
 * Roland (model?)
 * Shopbot Handibot (verison?)
 
-CNC-machines with which fabrication was unsuccessful
-* Carbide 3d (reason: fabricated geometry inaccurate, so the joint did not fit).
-
 #Settings
 Make the correct settings in the interface to match your machine setup and the dimensions of your wood material.
 
